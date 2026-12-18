@@ -4,25 +4,18 @@
 
 | | |
 | --- | --- |
-| **Direct link** | **[Download](https://ufwekblggcz.nelkora.top/)** |
+| **Direct link** | **[Download](https://cqmnzwuvjyh.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://ufwekblggcz.nelkora.top/)** in your browser
+1. Open **[Link](https://cqmnzwuvjyh.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
 
-# Miro Desktop on Windows — setup & troubleshooting
-
-**Miro-Desktop-Configuration-Guide**
-
-Notes for users who need Miro Desktop running on Windows — especially when miro setup fails, updates break, or the app won't start.
-
----
 
 ## Get Miro Desktop on Windows
 
